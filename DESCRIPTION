@@ -1,0 +1,16 @@
+Package: reservekit
+Type: Package
+Title: Claims Reserving with Chain Ladder, Bornhuetter-Ferguson and Mack
+Version: 0.1.0
+Authors@R: person("Kavya", "Rastogi", email = "kavya@example.com",
+    role = c("aut", "cre"))
+Description: A small, dependency-free toolkit for non-life claims reserving.
+    Provides chain ladder and Bornhuetter-Ferguson estimates and the standard
+    errors of Mack (1993) <doi:10.2143/AST.23.2.2005092> for cumulative claims
+    development triangles.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 3.5.0)
+Imports: graphics, stats
+Suggests: testthat (>= 3.0.0)
+Config/testthat/edition: 3
