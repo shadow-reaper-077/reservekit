@@ -10,7 +10,7 @@ A small R package for non-life claims reserving, with no dependencies beyond bas
 
 ```r
 # install.packages("remotes")
-remotes::install_github("YOUR-USERNAME/reservekit")
+remotes::install_github("shadow-reaper-077/reservekit")
 ```
 
 ## Use
