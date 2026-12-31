@@ -2,7 +2,7 @@ Package: reservekit
 Type: Package
 Title: Claims Reserving with Chain Ladder, Bornhuetter-Ferguson and Mack
 Version: 0.1.0
-Authors@R: person("Kavya", "Rastogi", email = "kavya@example.com",
+Authors@R: person("Kavya", "Rastogi", email = "abc923518@gmail.com",
     role = c("aut", "cre"))
 Description: A small, dependency-free toolkit for non-life claims reserving.
     Provides chain ladder and Bornhuetter-Ferguson estimates and the standard
